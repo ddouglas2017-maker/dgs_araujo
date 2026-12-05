@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: mart_estoque
+    description: Mart analítica de estoque
+
+    columns:
+      - name: Produto_ID
+        tests:
+          - not_null
+
+      - name: Fornecedor_ID
+        tests:
+          - not_null
+
+      - name: Data_Entrada_Compra
+        tests:
+          - not_null

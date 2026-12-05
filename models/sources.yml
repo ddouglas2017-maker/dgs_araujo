@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: gestao_estoque
+    database: Gestao_Estoque
+    schema: dbo
+
+    tables:
+      - name: Base_Tempo_Completa
+
+      - name: Dim_Fornecedores
+
+      - name: Dim_Locais
+
+      - name: Fato_Estoque
